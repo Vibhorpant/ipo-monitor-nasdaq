@@ -1,0 +1,23 @@
+Monitor the upcoming IPOs on U.S. Stock/
+│
+├── main.py                     # Master runner (scheduler entry point)
+│
+├── config/
+│   ├── config.yaml              # Thresholds, email, timezone
+│   └── secrets.yaml             # API keys, email credentials
+│
+├── data_sources/
+│   └── ipo_fetcher.py           # Fetch IPO data (API or scraping)
+│
+├── processors/
+│   └── ipo_filter.py            # Date + offer amount logic
+│
+├── notifications/
+│   └── email_sender.py          # Email utility
+│
+├── utils/
+│   ├── time_utils.py            # Dubai time handling
+│   └── logger.py                # Logging
+│
+├── requirements.txt
+└── README.md
